@@ -1,5 +1,5 @@
 import {
-  BrowserRouter,
+  HashRouter,
   Link,
   NavLink,
   Route,
@@ -120,12 +120,9 @@ function App() {
   const assignmentsUrl = `${basename}/13_2/`;
 
   return (
-    <BrowserRouter
-      basename={basename}
-      future={{ v7_startTransition: true, v7_relativeSplatPath: true }}
-    >
+    <HashRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
       <SiteLayout assignmentsUrl={assignmentsUrl} />
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 

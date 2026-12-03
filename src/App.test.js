@@ -37,9 +37,17 @@ test("13_2 is a standalone HTML page with project links and four exercises", () 
   expect(page.querySelectorAll(".project-links a")).toHaveLength(2);
   expect(page.querySelectorAll("details")).toHaveLength(4);
 
-  const catalogLink = page.querySelector('.project-links a[href="../courses"]');
-  expect(catalogLink.getAttribute("href")).toBe("../courses");
+  const catalogLink = page.querySelector(
+    '.project-links a[href="../#/courses"]'
+  );
+  expect(catalogLink.getAttribute("href")).toBe("../#/courses");
   expect(catalogLink.getAttribute("target")).toBe("_blank");
+  expect(
+    new URL(
+      catalogLink.getAttribute("href"),
+      "https://aadi-eee.github.io/course-catalog-13_2/13_2/"
+    ).href
+  ).toBe("https://aadi-eee.github.io/course-catalog-13_2/#/courses");
 
   const portfolioLink = page.querySelector(
     '.project-links a[href="https://aadi-eee.github.io/portfolio/"]'
@@ -51,7 +59,7 @@ test("13_2 is a standalone HTML page with project links and four exercises", () 
 });
 
 test("unknown routes show a 404 with a link back home", () => {
-  window.history.replaceState({}, "", "/unknown-page");
+  window.history.replaceState({}, "", "/#/unknown-page");
   render(<App />);
 
   expect(
@@ -62,5 +70,5 @@ test("unknown routes show a 404 with a link back home", () => {
   expect(
     screen.getByRole("heading", { name: /find your next course/i })
   ).toBeInTheDocument();
-  window.history.replaceState({}, "", "/");
+  window.history.replaceState({}, "", "/#/");
 });
