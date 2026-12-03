@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="13_2 assignment links and React Router practice exercises.">
+    <title>My 13_2 Assignments</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --paper: #fbf9f1;
+            --ink: #1a1212;
+            --pink: #f4c9e2;
+            --butter: #f8ebb5;
+            --maroon: #6b0f1a;
+            --brown: #4a1f1d;
+        }
+
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            background: var(--pink);
+            color: var(--ink);
+            font-family: "Instrument Serif", Georgia, serif;
+            font-size: 20px;
+        }
+
+        .card {
+            max-width: 640px;
+            margin: 0 auto;
+            padding: 40px 32px 48px;
+            background: var(--paper);
+            text-align: center;
+        }
+
+        .back {
+            display: inline-block;
+            margin-bottom: 24px;
+            font-size: 16px;
+            color: var(--maroon);
+        }
+
+        h1 {
+            font-weight: 400;
+            font-size: clamp(2.2rem, 7vw, 3.4rem);
+            line-height: 1.05;
+            margin: 0 0 8px;
+            color: var(--ink);
+        }
+
+        h1 .script {
+            font-family: "Pinyon Script", cursive;
+            font-size: 1.2em;
+            color: var(--maroon);
+        }
+
+        h2 {
+            font-weight: 400;
+            font-size: 1.3rem;
+            margin: 0 0 28px;
+            padding-bottom: 14px;
+            border-bottom: 1px dotted var(--ink);
+        }
+
+        ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 14px;
+        }
+
+        li a {
+            display: block;
+            padding: 10px 20px;
+            background: var(--butter);
+            border: 1px dashed var(--ink);
+            border-radius: 99px;
+            color: var(--ink);
+            text-decoration: none;
+        }
+
+        li a:hover {
+            background: var(--brown);
+            color: var(--paper);
+        }
+
+        .project-links {
+            margin-bottom: 38px;
+        }
+
+        .exercise-list {
+            text-align: left;
+        }
+
+        .exercise-list li {
+            padding: 12px 14px;
+            border: 1px dashed var(--ink);
+            border-radius: 14px;
+        }
+
+        .exercise-list strong {
+            color: var(--maroon);
+        }
+
+        details {
+            margin-top: 9px;
+            font-size: 16px;
+        }
+
+        summary {
+            width: fit-content;
+            color: var(--maroon);
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .answer {
+            margin: 8px 0 0;
+        }
+
+        code {
+            overflow-wrap: anywhere;
+            font-family: Consolas, "Courier New", monospace;
+            font-size: 0.82em;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="card">
+        <a class="back" href="https://aadi-eee.github.io/webprogramming/#work">
+            &larr; Back to all assignments
+        </a>
+
+        <h1>My <span class="script">13_2</span> Assignments</h1>
+
+        <h2>Project Links</h2>
+        <ul class="project-links">
+            <li>
+                <a href="../courses" target="_blank" rel="noopener noreferrer">
+                    Course Catalog App (React)
+                </a>
+            </li>
+            <li>
+                <a href="https://aadi-eee.github.io/portfolio/" target="_blank" rel="noopener noreferrer">
+                    React Portfolio
+                </a>
+            </li>
+        </ul>
+
+        <h2>Practice Exercises 1–4</h2>
+        <ul class="exercise-list">
+            <li>
+                <strong>Exercise 1:</strong>
+                What does <code>&lt;Link to="/profile"&gt;</code> do differently
+                from <code>&lt;a href="/profile"&gt;</code> in a React SPA?
+                <details>
+                    <summary>Show answer</summary>
+                    <p class="answer">
+                        React Router's <code>Link</code> changes routes without a full
+                        browser reload. A regular anchor requests the destination as
+                        a new document.
+                    </p>
+                </details>
+            </li>
+            <li>
+                <strong>Exercise 2:</strong>
+                For <code>/products/:productId/reviews/:reviewId</code>, write
+                the <code>useParams</code> call that reads both parameters.
+                <details>
+                    <summary>Show answer</summary>
+                    <p class="answer">
+                        <code>const { productId, reviewId } = useParams();</code>
+                    </p>
+                </details>
+            </li>
+            <li>
+                <strong>Exercise 3:</strong>
+                After a form succeeds, redirect to <code>/success</code> and
+                prevent returning to the form with the Back button. What
+                navigation call do you make?
+                <details>
+                    <summary>Show answer</summary>
+                    <p class="answer">
+                        <code>navigate("/success", { replace: true });</code>
+                    </p>
+                </details>
+            </li>
+            <li>
+                <strong>Exercise 4:</strong>
+                What is the purpose of the <code>&lt;Outlet /&gt;</code>
+                component, and where does it go?
+                <details>
+                    <summary>Show answer</summary>
+                    <p class="answer">
+                        <code>&lt;Outlet /&gt;</code> renders the matched child
+                        route. Put it in a parent route's layout where child page
+                        content should appear.
+                    </p>
+                </details>
+            </li>
+        </ul>
+    </main>
+</body>
+</html>
