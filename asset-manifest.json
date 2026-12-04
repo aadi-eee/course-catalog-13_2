@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/course-catalog-13_2/static/css/main.57ae6856.css",
-    "main.js": "/course-catalog-13_2/static/js/main.82c64ef7.js",
+    "main.css": "/course-catalog-13_2/static/css/main.4eda9cdf.css",
+    "main.js": "/course-catalog-13_2/static/js/main.057aea18.js",
     "static/js/453.ccef236e.chunk.js": "/course-catalog-13_2/static/js/453.ccef236e.chunk.js",
     "index.html": "/course-catalog-13_2/index.html",
-    "main.57ae6856.css.map": "/course-catalog-13_2/static/css/main.57ae6856.css.map",
-    "main.82c64ef7.js.map": "/course-catalog-13_2/static/js/main.82c64ef7.js.map",
+    "main.4eda9cdf.css.map": "/course-catalog-13_2/static/css/main.4eda9cdf.css.map",
+    "main.057aea18.js.map": "/course-catalog-13_2/static/js/main.057aea18.js.map",
     "453.ccef236e.chunk.js.map": "/course-catalog-13_2/static/js/453.ccef236e.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.57ae6856.css",
-    "static/js/main.82c64ef7.js"
+    "static/css/main.4eda9cdf.css",
+    "static/js/main.057aea18.js"
   ]
 }
