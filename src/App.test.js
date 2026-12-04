@@ -16,6 +16,12 @@ test("course list opens a course detail page", () => {
   expect(
     screen.getByRole("heading", { name: /courses to explore/i })
   ).toBeInTheDocument();
+  expect(document.querySelector(".page-heading h1 .script")).toHaveTextContent(
+    "explore"
+  );
+  expect(document.querySelector(".course-listing-featured")).toHaveTextContent(
+    "A good place to start"
+  );
 
   userEvent.click(
     screen.getByRole("link", { name: /view web programming details/i })

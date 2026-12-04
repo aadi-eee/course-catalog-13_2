@@ -15,7 +15,9 @@ function Home() {
   return (
     <section className="hero-page">
       <p className="eyebrow">LEARN SOMETHING NEW</p>
-      <h1>Find your next course.</h1>
+      <h1>
+        Find your next <span className="script">course.</span>
+      </h1>
       <p className="hero-copy">
         Explore practical classes, meet your instructors, and build skills one
         lesson at a time.
@@ -36,7 +38,9 @@ function About() {
   return (
     <section className="content-page narrow-page">
       <p className="eyebrow">ABOUT</p>
-      <h1>Learning by building.</h1>
+      <h1>
+        Learning <span className="script">by building.</span>
+      </h1>
       <p>
         Course Catalog is a small React app for exploring courses. It
         demonstrates reusable components, data-driven lists, and client-side

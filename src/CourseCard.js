@@ -9,6 +9,9 @@ function CourseCard({ course }) {
           {required ? "Required" : "Elective"}
         </span>
       </div>
+      {course.id === 1 && (
+        <p className="featured-note">A good place to start</p>
+      )}
       <h2>{title}</h2>
       <p className="instructor">{instructor}</p>
       <div className="course-meta">

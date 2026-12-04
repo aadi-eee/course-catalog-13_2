@@ -8,14 +8,21 @@ function CourseCatalog() {
       <div className="page-heading">
         <div>
           <p className="eyebrow">THE CATALOG</p>
-          <h1>Courses to explore</h1>
+          <h1>
+            Courses to <span className="script">explore</span>
+          </h1>
           <p>Five classes to help you build your next skill.</p>
         </div>
         <span className="course-count">{courses.length} COURSES</span>
       </div>
       <div className="catalog">
         {courses.map((course) => (
-          <article className="course-listing" key={course.id}>
+          <article
+            className={`course-listing${
+              course.id === 1 ? " course-listing-featured" : ""
+            }`}
+            key={course.id}
+          >
             <CourseCard course={course} />
             <Link
               className="course-link"
